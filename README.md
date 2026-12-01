@@ -12,7 +12,7 @@ Copyright (c) 2026 Tarkk. All rights reserved except as expressly licensed.
 
 **License:** [PolyForm Noncommercial 1.0.0](LICENSE). You may use, modify, and share this software for noncommercial purposes, subject to the license terms. This project is source-available, not OSI-approved open source.
 
-**Commercial use:** Prior written permission is required. Contact **tarkk.hp@gmail.com** to discuss separate commercial licensing terms, including possible fees or revenue sharing. No commercial permission is granted by this notice.
+**Commercial use:** Prior written permission is required. Contact **info@tarkk.ir** to discuss separate commercial licensing terms, including possible fees or revenue sharing. No commercial permission is granted by this notice.
 
 **Previously released versions:** Code already distributed under AGPL-3.0 remains available under that license for recipients of those versions; this change does not revoke previously granted rights.
 

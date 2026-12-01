@@ -6,7 +6,7 @@ import (
 )
 
 // SupportEmail is fixed; the app shows the same address.
-const SupportEmail = "tarkk.hp@gmail.com"
+const SupportEmail = "support@tarkk.ir"
 
 // LogoURL is the app icon on the website. Mail clients that block remote
 // images show the alt text instead, and nothing in the email depends on it.

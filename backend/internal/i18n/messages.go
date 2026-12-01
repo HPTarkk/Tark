@@ -4,7 +4,7 @@ import "strings"
 
 // supportEmail must equal mail.SupportEmail (a test checks). Kept here so
 // this package stays free of the mail package's dependencies.
-const supportEmail = "tarkk.hp@gmail.com"
+const supportEmail = "support@tarkk.ir"
 
 // text is one message in both languages. {email} and {count} are filled in
 // by Message.

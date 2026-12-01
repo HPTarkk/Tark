@@ -3,7 +3,7 @@
 /// network — the built-in address is the floor, never a placeholder.
 abstract final class SupportConfig {
   /// Same address the website's legal pages publish.
-  static const email = 'tarkk.hp@gmail.com';
+  static const email = 'support@tarkk.ir';
 
   static Uri mailto({String? subject}) => Uri(
     scheme: 'mailto',

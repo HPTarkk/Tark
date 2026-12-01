@@ -189,7 +189,7 @@ void main() {
     expect(mutes.isSenderMuted('sender-kian'), isTrue);
     expect(sent, isNotNull);
     expect(sent!.scheme, 'mailto');
-    expect(sent!.path, 'tarkk.hp@gmail.com');
+    expect(sent!.path, 'support@tarkk.ir');
     final query = sent!.query;
     expect(query, isNot(contains('+')));
     final subject = Uri.decodeComponent(
